@@ -100,19 +100,19 @@
 },
 {
 "id": "r7",
-"date": "2026-02",
+"date": "2026-12-17",
 "scope": "EU",
 "source": "EASA",
-"type": "Opinion",
-"title": "Opinion 01/2026 — Regular update of air operations rules",
-"summary": "Proposes amendments to Regulation 965/2012, including a new Subpart ORO.OCP on training of operations control personnel, a switch from ETOPS to EDTO and helicopter equipment changes. One-year general transition, three years for OCP training. The Commission draft based on it is expected to go to the committee vote in October 2026.",
-"impact": "Survey operators with a central dispatch or operations-control function may face new training obligations for that staff.",
-"status": "Proposed · Commission vote expected Oct 2026",
-"url": "https://www.easa.europa.eu/en/document-library/opinions/opinion-no-012026",
-"confidence": "medium",
+"type": "Implementing Regulation",
+"title": "Implementing Regulation (EU) 2026/2758 — Air operations update (ex-Opinion 01/2026)",
+"summary": "The Commission adopted the air-operations update proposed in Opinion 01/2026; it was published in the Official Journal on 17 December 2026 and applies from 6 January 2028. Besides new operations-control-personnel training (CAT/NCC only) and EDTO, it amends Part-SPO, e.g. new mass-and-balance documentation rules (SPO.POL.110/116), PBN database checks before flight, flight in icing only if certified and equipped, and documents carried on board.",
+"impact": "Declared Part-SPO survey operators should review their operations manual and mass-and-balance procedures against the amended Part-SPO before 6 January 2028.",
+"status": "Adopted · applies from 6 Jan 2028",
+"url": "https://www.easa.europa.eu/en/document-library/regulations/commission-implementing-regulation-eu-20262758",
+"confidence": "high",
 "affects": [],
 "added": "2026-09-29",
-"updated": "2026-10-13"
+"updated": "2026-12-21"
 },
 {
 "id": "r8",
@@ -152,14 +152,14 @@
 "source": "EASA",
 "type": "NPA",
 "title": "NPA 2025-09 — SERA update and FF-ICE",
-"summary": "Proposes preliminary and electronic flight plans (eFPL) with unique flight identifiers, filing up to 120 hours before off-block, and 'N' in the SSR field when the transponder is unserviceable.",
+"summary": "Proposes preliminary and electronic flight plans (eFPL) with unique flight identifiers, filing up to 120 hours before off-block, and 'N' in the SSR field when the transponder is unserviceable. EASA turned the NPA into Opinion 09/2026 (1 December 2026), now awaiting a Commission regulation; no application date is set yet.",
 "impact": "Flight planning for cross-border survey missions will move to the new eFPL formats and procedures.",
-"status": "Proposed · consultation closed 19 Feb 2026",
-"url": "https://hub.easa.europa.eu/crt/docs/rule_SERA/from_1",
+"status": "Opinion published 1 Dec 2026 · Commission adoption pending",
+"url": "https://www.easa.europa.eu/en/node/144571",
 "confidence": "high",
 "affects": [],
 "added": "2026-09-29",
-"updated": "2026-10-13"
+"updated": "2026-12-21"
 },
 {
 "id": "r11",
@@ -240,18 +240,19 @@
 },
 {
 "id": "r16",
-"date": "2026-09-14",
+"date": "2026-11-19",
 "scope": "EU",
 "source": "European Commission · Council",
 "type": "Delegated Regulation",
-"title": "2026 update of the EU dual-use control list (Regulation (EU) 2021/821, Annex I)",
-"summary": "The Commission adopted the annual replacement of the dual-use control list on 14 September 2026; it is now under scrutiny by Parliament and Council. It is not yet confirmed whether the entries for cameras, LiDAR or inertial navigation changed. Expected to enter into force around November 2026.",
+"title": "Delegated Regulation (EU) 2026/2288 — 2026 update of the EU dual-use control list",
+"summary": "The 2026 replacement of Annex I to Regulation (EU) 2021/821 is reported as published in the Official Journal on 19 November 2026 and in force since 20 November 2026. The main reported changes concern semiconductors and advanced computing; whether the camera, laser/LiDAR or inertial-navigation entries changed is not confirmed, and the EUR-Lex text could not be opened in this review.",
 "impact": "Operators taking airborne cameras, LiDAR or high-grade IMUs outside the EU (for example to Serbia, North Macedonia or Montenegro) should re-check export classifications once it is published.",
-"status": "Adopted · in scrutiny",
+"status": "In force since 20 Nov 2026 (reported)",
 "url": "https://data.consilium.europa.eu/doc/document/ST-13154-2026-ADD-1/en/pdf",
 "confidence": "medium",
 "affects": [],
-"added": "2026-10-13"
+"added": "2026-10-13",
+"updated": "2026-12-21"
 },
 {
 "id": "r17",
