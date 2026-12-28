@@ -100,19 +100,19 @@
 },
 {
 "id": "r7",
-"date": "2026-02",
+"date": "2026-12-17",
 "scope": "EU",
 "source": "EASA",
-"type": "Opinion",
-"title": "Opinion 01/2026 — Regular update of air operations rules",
-"summary": "Proposes amendments to Regulation 965/2012, including a new Subpart ORO.OCP on training of operations control personnel, a switch from ETOPS to EDTO and helicopter equipment changes. One-year general transition, three years for OCP training. The Commission draft based on it is expected to go to the committee vote in October 2026.",
-"impact": "Survey operators with a central dispatch or operations-control function may face new training obligations for that staff.",
-"status": "Proposed · Commission vote expected Oct 2026",
-"url": "https://www.easa.europa.eu/en/document-library/opinions/opinion-no-012026",
+"type": "Implementing Regulation",
+"title": "Implementing Regulation (EU) 2026/2758 — Air operations update (operations control personnel, EDTO)",
+"summary": "Adopted on 16 December 2026 and published on 17 December, this act turns Opinion 01/2026 into law. It adds a new Subpart ORO.OCP on operations control personnel for CAT and NCC operators, replaces ETOPS with EDTO and changes oversight and occurrence-reporting provisions. It enters into force 20 days after publication; most rules apply from 6 January 2028 and the OCP training rules from 6 January 2030.",
+"impact": "Little direct effect on Part-SPO survey flights (OCP rules target CAT and NCC operators), but survey companies that also hold an AOC or fly complex aircraft under NCC should plan for the new OCP training and updated AOC forms.",
+"status": "Adopted · most rules apply from 6 Jan 2028",
+"url": "https://www.easa.europa.eu/en/document-library/regulations/commission-implementing-regulation-eu-20262758",
 "confidence": "medium",
 "affects": [],
 "added": "2026-09-29",
-"updated": "2026-10-13"
+"updated": "2026-12-28"
 },
 {
 "id": "r8",
@@ -152,14 +152,14 @@
 "source": "EASA",
 "type": "NPA",
 "title": "NPA 2025-09 — SERA update and FF-ICE",
-"summary": "Proposes preliminary and electronic flight plans (eFPL) with unique flight identifiers, filing up to 120 hours before off-block, and 'N' in the SSR field when the transponder is unserviceable.",
+"summary": "EASA published Opinion 09/2026 on 1 December 2026, based on NPA 2025-09. It proposes initial FF-ICE requirements in SERA with consequential flight-planning changes (also touching Regulations 2017/373 and 965/2012), to be phased in with the CP1 Regulation. Whether the final text keeps the NPA details (eFPL, filing up to 120 h ahead, 'N' in the SSR field) is not yet confirmed.",
 "impact": "Flight planning for cross-border survey missions will move to the new eFPL formats and procedures.",
-"status": "Proposed · consultation closed 19 Feb 2026",
-"url": "https://hub.easa.europa.eu/crt/docs/rule_SERA/from_1",
-"confidence": "high",
+"status": "Opinion 09/2026 published 1 Dec 2026 · awaiting Commission adoption",
+"url": "https://www.easa.europa.eu/document-library/opinions/opinion-no-092026",
+"confidence": "medium",
 "affects": [],
 "added": "2026-09-29",
-"updated": "2026-10-13"
+"updated": "2026-12-28"
 },
 {
 "id": "r11",
@@ -240,33 +240,35 @@
 },
 {
 "id": "r16",
-"date": "2026-09-14",
+"date": "2026-11-19",
 "scope": "EU",
 "source": "European Commission · Council",
 "type": "Delegated Regulation",
-"title": "2026 update of the EU dual-use control list (Regulation (EU) 2021/821, Annex I)",
-"summary": "The Commission adopted the annual replacement of the dual-use control list on 14 September 2026; it is now under scrutiny by Parliament and Council. It is not yet confirmed whether the entries for cameras, LiDAR or inertial navigation changed. Expected to enter into force around November 2026.",
+"title": "Delegated Regulation (EU) 2026/2288 — 2026 update of the EU dual-use control list",
+"summary": "The annual replacement of Annex I to Regulation (EU) 2021/821 was published in the Official Journal on 19 November 2026 and has applied since 20 November. It aligns the list with the 2025 Wassenaar, Australia Group and NSG decisions and adjusts some control parameters; it is not confirmed whether entries for cameras, LiDAR or inertial navigation changed.",
 "impact": "Operators taking airborne cameras, LiDAR or high-grade IMUs outside the EU (for example to Serbia, North Macedonia or Montenegro) should re-check export classifications once it is published.",
-"status": "Adopted · in scrutiny",
-"url": "https://data.consilium.europa.eu/doc/document/ST-13154-2026-ADD-1/en/pdf",
+"status": "In force since 20 Nov 2026",
+"url": "https://policy.trade.ec.europa.eu/news/2026-update-eu-control-list-dual-use-items-2026-09-14_en",
 "confidence": "medium",
 "affects": [],
-"added": "2026-10-13"
+"added": "2026-10-13",
+"updated": "2026-12-28"
 },
 {
 "id": "r17",
-"date": "2026-09-08",
+"date": "2026-11-13",
 "scope": "EU",
 "source": "European Commission · Council",
 "type": "Delegated Regulation",
-"title": "Flight time limitations for air taxi, emergency medical and single-pilot operations",
-"summary": "Extends EU flight and duty time rules to commercial air taxi, emergency medical and single-pilot aeroplane operations, replacing the old Subpart Q. Under scrutiny; most provisions would apply from 15 October 2028.",
+"title": "Delegated Regulation (EU) 2026/1979 — Flight time limitations for air taxi, emergency medical and single-pilot operations",
+"summary": "Published in the Official Journal on 13 November 2026, it extends EU flight and duty time rules to commercial air taxi, emergency medical and single-pilot aeroplane operations, replacing the old Subpart Q. The main rules apply from 15 October 2028; incorporation into the EEA Agreement (Norway, Iceland) is still pending.",
 "impact": "Does not affect Part-SPO survey flights. It does affect survey companies that also hold an AOC for single-pilot or air-taxi flights.",
-"status": "Adopted · applies from 15 Oct 2028 (proposed)",
-"url": "https://data.consilium.europa.eu/doc/document/ST-12992-2026-INIT/fr/pdf",
+"status": "In force · applies from 15 Oct 2028",
+"url": "https://www.efta.int/eea-lex/32026r1979",
 "confidence": "high",
 "affects": [],
-"added": "2026-10-13"
+"added": "2026-10-13",
+"updated": "2026-12-28"
 },
 {
 "id": "r18",
@@ -282,5 +284,20 @@
 "confidence": "high",
 "affects": [],
 "added": "2026-10-13"
+},
+{
+"id": "r19",
+"date": "2026-11-20",
+"scope": "EU",
+"source": "EASA",
+"type": "Safety Information Bulletin",
+"title": "SIB 2026-04R1 — Use of Jet A fuel in a Jet A-1 environment",
+"summary": "EASA's bulletin (first issued 8 May 2026) warns that Jet A, now supplied at some European airports, has a higher maximum freezing point than Jet A-1, and asks operators, fuel suppliers and ground handlers to review procedures and communication on fuel grade. A first revision was issued on 20 November 2026; what exactly changed in R1 is not confirmed.",
+"impact": "Turboprop and jet-fuel survey aircraft (C208, King Air, Jet-A1 diesel twins) flying long legs at altitude in cold weather should check which grade they uplift and its freezing-point limits against the AFM.",
+"status": "In force (advisory) · revised 20 Nov 2026",
+"url": "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-issues-sib-safe-usage-jet-aviation-fuel-europe",
+"confidence": "medium",
+"affects": [],
+"added": "2026-12-28"
 }
 ]
